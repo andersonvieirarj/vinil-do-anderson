@@ -1,0 +1,9 @@
+# Vinil do Anderson V0.3 — projeto experimental
+
+Abra www/index.html para testar cadastro local. Para câmera, publique em HTTPS ou use localhost. Exporte JSON da V0.2 e restaure no novo aplicativo. Dados não migram automaticamente entre origens.
+
+## APK via GitHub Actions
+Crie repositório privado no GitHub, extraia este ZIP e envie seu conteúdo (incluindo .github/workflows/android.yml) à raiz. Em Actions, abra APK Android de teste, Run workflow. Se a compilação concluir, baixe o artifact Vinil-do-Anderson-APK, extraia app-debug.apk e instale no Android, autorizando instalação desta fonte. O APK de debug é somente para testes. A compilação não foi executada neste ambiente. Alternativamente use Android Studio, npm install, npx cap add android, npx cap sync android, e assembleDebug. Permissão de câmera e WebView precisam de homologação.
+
+## Serviços online
+MusicBrainz sem token; Discogs requer token pessoal na sessão. OCR e leitor alternativo baixam bibliotecas CDN. Reconhecimento visual e backup remoto requerem servidor próprio: Node 22, ACCESS_KEY aleatória com 32+ caracteres, OPENAI_API_KEY (somente servidor, cobrança separada), opcional VISION_MODEL, BACKUP_FILE em volume persistente. Execute node server/server.mjs atrás de proxy HTTPS com limitação de requisições e tamanho. Não exponha chave nem backup. Um único acervo privado; restauração manual substitui dados após confirmação, sem merge automático. Não é sincronização contínua. A consulta de preço Discogs registra menor oferta em BRL, não média histórica do mercado. O reconhecimento visual sugere artista e título, exige confirmação da edição. Serviços e dispositivos não foram testados. Não há APK, versão iOS ou garantia de compatibilidade de câmera nesta entrega. Armazenamento local ainda usa localStorage, com limite de espaço; mantenha backups.
